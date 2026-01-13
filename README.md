@@ -1,4 +1,4 @@
-# Frozen Lake Reinforcement Learning - Assignment 4
+# Frozen Lake Reinforcement Learning - 
 
 ## Project Overview
 
