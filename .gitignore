@@ -1,0 +1,30 @@
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Models / Pickle / Data Artifacts
+*.pkl
+*.pt
+*.h5
+*.joblib
+
+# RL environment logs
+*.monitor.csv
+*.log
